@@ -1,6 +1,6 @@
 # Music Player Queue System
 
-## 🚀 Features
+##  Features
 
 - **Queue Management**: Maintains a minimum 10-song queue with automatic refilling
 - **Genre Filtering**: Filter songs by genre with real-time queue updates
@@ -9,7 +9,7 @@
 - **Queue Manipulation**: Remove songs from any position in the queue
 - **Responsive Design**: Modern, clean UI with smooth interactions
 
-## 🛠️ Installation & Setup
+## Installation & Setup
 
 ### Prerequisites
 
